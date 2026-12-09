@@ -2,7 +2,7 @@
 This is a simple calculator app that uses Java, Maven and Spring Framework. This project is being used for the DevOps module to demonstrate effective usage of programming practices.
 
 ## Badges
-This section will be added to later when GitHub Actions are integrated
+[![Java CI with Maven](https://github.com/jackboyleATU/DevOps-Calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/jackboyleATU/DevOps-Calculator/actions/workflows/ci.yml)
 
 ## Features
 - [x] Web form UI
@@ -40,6 +40,10 @@ src/main/resources/templates/
 
 ## License
 Licensed under GPL-3.0, see [LICENSE](LICENSE)
+
+## Security
+If security concern are found, refer to [SECURITY](SECURITY.md)
+
 
 ## Branching Strategy
 This project uses **GitHub Flow**
