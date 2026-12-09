@@ -41,6 +41,10 @@ src/main/resources/templates/
 ## License
 Licensed under GPL-3.0, see [LICENSE](LICENSE)
 
+## Security
+If security concern are found, refer to [SECURITY](SECURITY.md)
+
+
 ## Branching Strategy
 This project uses **GitHub Flow**
 GitHub Flow is a lightweight branching strategy that uses a single protected 'main' branch and short-lived feature branches.
